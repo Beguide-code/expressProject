@@ -1,0 +1,15 @@
+<html>
+    <body>
+        <a href="/new">Add a new message</a>
+        <ul>
+            <% messages.forEach((message,index) => { %>
+            <li>
+                <span> <%= message.text %> </span>
+                <span> <%= message.user %> </span>
+                <span> <%= message.added %> </span>
+                <a href="/message/<%= index %>">Open</a>
+            </li>
+            <% }); %>
+        </ul>
+    </body>
+</html>
